@@ -1,0 +1,18 @@
+{"location":"layout.tsx:27","message":"RootLayout render","data":{"isServer":true},"timestamp":1766785394093,"sessionId":"debug-session","runId":"run1","hypothesisId":"B"}
+{"location":"page.tsx:6","message":"Home component render","data":{"isServer":true},"timestamp":1766785394116,"sessionId":"debug-session","runId":"run1","hypothesisId":"C"}
+{"location":"ContactSection.tsx:9","message":"ContactSection render start","data":{"isServer":true},"timestamp":1766785394385,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:16","message":"useState hooks executed","data":{"hookCount":5},"timestamp":1766785394386,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"layout.tsx:27","message":"RootLayout render","data":{"isServer":true},"timestamp":1766785394541,"sessionId":"debug-session","runId":"run1","hypothesisId":"B"}
+{"location":"page.tsx:6","message":"Home component render","data":{"isServer":true},"timestamp":1766785394550,"sessionId":"debug-session","runId":"run1","hypothesisId":"C"}
+{"location":"ContactSection.tsx:9","message":"ContactSection render start","data":{"isServer":true},"timestamp":1766785394633,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:16","message":"useState hooks executed","data":{"hookCount":5},"timestamp":1766785394634,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:9","message":"ContactSection render start","data":{"isServer":false},"timestamp":1766785394877,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:16","message":"useState hooks executed","data":{"hookCount":5},"timestamp":1766785394877,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:9","message":"ContactSection render start","data":{"isServer":false},"timestamp":1766785394878,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:16","message":"useState hooks executed","data":{"hookCount":5},"timestamp":1766785394878,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:9","message":"ContactSection render start","data":{"isServer":false},"timestamp":1766785395509,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:16","message":"useState hooks executed","data":{"hookCount":5},"timestamp":1766785395514,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:16","message":"useState hooks executed","data":{"hookCount":5},"timestamp":1766785395510,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"ContactSection.tsx:9","message":"ContactSection render start","data":{"isServer":false},"timestamp":1766785395513,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"layout.tsx:27","message":"RootLayout render","data":{"isServer":true},"timestamp":1766785444226,"sessionId":"debug-session","runId":"run1","hypothesisId":"B"}
+{"location":"layout.tsx:27","message":"RootLayout render","data":{"isServer":true},"timestamp":1766785444325,"sessionId":"debug-session","runId":"run1","hypothesisId":"B"}
